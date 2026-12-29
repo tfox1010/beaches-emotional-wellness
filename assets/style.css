@@ -633,3 +633,32 @@ footer p,
     min-height: 72px;
   }
 }
+/* Refine desktop header proportions */
+
+@media (min-width: 1321px) {
+  .header .header-content {
+    max-width: 1280px;
+    padding-left: 28px;
+    padding-right: 28px;
+    gap: 30px;
+  }
+
+  .header nav {
+    gap: 20px;
+  }
+
+  .header nav > a:not(.button) {
+    font-size: .8rem;
+  }
+
+  .header nav .small-button {
+    padding: 11px 15px;
+    font-size: .87rem;
+  }
+}
+
+@media (min-width: 1181px) and (max-width: 1320px) {
+  .header .header-content {
+    max-width: 1280px;
+  }
+}
