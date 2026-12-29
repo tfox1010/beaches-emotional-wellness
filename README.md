@@ -1,12 +1,31 @@
+
 # Beaches Emotional Wellness
 
-Static website for Tommy Fox, LMHC, designed for GitHub Pages.
+Official website for Beaches Emotional Wellness and Tommy Fox, LMHC, hosted on GitHub Pages.
 
-## Preview
-Enable GitHub Pages in Settings → Pages using `main` / `(root)`.
+## Live website
 
-## Important: scheduling / login portal
-The existing portal URLs use the `www.beachesemotionalwellness.com` hostname. **Do not change the domain DNS to GitHub Pages until the portal host routing is resolved.** Repointing it can break the schedule and login routes. Request a provider-hosted URL for both portals or use a separate hostname for the marketing site.
+https://www.beachesemotionalwellness.com/
 
-## Publishing checklist
-Confirm phone number, address, fees, biographies, clinical claims, and patient disclosures with Tommy before switching the live domain. The public site must not collect protected health information.
+## Hosting
+
+GitHub Pages uses the `main` branch and root directory, with a custom domain and HTTPS.
+
+## Scheduling and client login
+
+Appointment requests and existing client login are managed through SimplePractice.
+
+- Scheduling: https://tommy-fox.clientsecure.me
+- Client login: https://tommy-fox.clientsecure.me/sign-in
+
+The website uses the SimplePractice Appointment Request Widget.
+
+## Website maintenance checklist
+
+- Verify navigation and internal links.
+- Confirm scheduling and client login functionality.
+- Maintain accurate service descriptions, fees, and professional credentials.
+- Update the XML sitemap when pages are added or removed.
+- Monitor indexing through Google Search Console.
+- Maintain responsive desktop and mobile layouts.
+- Do not collect protected health information through public website channels.
