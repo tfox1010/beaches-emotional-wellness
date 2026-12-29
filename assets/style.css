@@ -508,3 +508,128 @@ footer p,
     height: 100px;
   }
 }
+/* =========================================
+   Responsive header and navigation spacing
+   ========================================= */
+
+.header .header-content {
+  max-width: 1440px;
+  padding-left: 28px;
+  padding-right: 28px;
+  gap: 24px;
+}
+
+.header .brand {
+  flex-shrink: 0;
+}
+
+.header .brand-name {
+  white-space: nowrap;
+}
+
+/* Desktop navigation */
+
+@media (min-width: 1181px) {
+  .header nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: nowrap;
+    gap: 18px;
+  }
+
+  .header nav > a {
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .header nav > a:not(.button) {
+    font-size: .76rem;
+  }
+
+  .header nav .small-button {
+    padding: 11px 14px;
+    font-size: .8rem;
+  }
+}
+
+/* Compact desktop navigation */
+
+@media (min-width: 1181px) and (max-width: 1320px) {
+  .header .header-content {
+    gap: 18px;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .header nav {
+    gap: 12px;
+  }
+
+  .header nav > a:not(.button) {
+    font-size: .73rem;
+  }
+
+  .header .brand {
+    font-size: .96rem;
+  }
+
+  .header .brand-logo {
+    width: 42px;
+    height: 42px;
+  }
+}
+
+/* Tablet and mobile navigation */
+
+@media (max-width: 1180px) {
+  .header .header-content {
+    min-height: 76px;
+    padding-left: 20px;
+    padding-right: 20px;
+    gap: 16px;
+  }
+
+  .menu-toggle {
+    display: block;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+
+  .header nav {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    background: var(--paper);
+    padding: 18px 22px 25px;
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 15px 20px #00000015;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    max-height: calc(100vh - 100px);
+    overflow-y: auto;
+  }
+
+  .header nav.open {
+    display: flex;
+  }
+
+  .header nav > a:not(.button) {
+    font-size: .96rem;
+    padding: 6px 0;
+  }
+
+  .header nav .small-button {
+    align-self: flex-start;
+    padding: 12px 20px;
+  }
+}
+
+@media (max-width: 760px) {
+  .header .header-content {
+    min-height: 72px;
+  }
+}
